@@ -1,4 +1,4 @@
-# TaskFlow
+# codealpha_tasks_TaskFlow
 
 TaskFlow is a premium collaborative project management workspace built for CodeAlpha Internship Task 3. It combines a focused dashboard, project directory, task detail drawer, calendar, team workload, reports, inbox, and workspace settings.
 
